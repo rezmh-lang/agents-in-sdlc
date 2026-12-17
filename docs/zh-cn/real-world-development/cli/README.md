@@ -16,13 +16,15 @@ lastUpdated: 2026-06-30
 |----------|-------|-------------|
 | [0. 先决条件][ex0] | 设置 | 创建存储库和 codespace |
 | [1. 安装 Copilot CLI][ex1] | 安装 | 安装并验证 Copilot CLI |
-| [2. 自定义说明][ex2] | 上下文 | 添加一条说明，并观察 Copilot CLI 如何遵循它 |
-| [3. 生成代码][ex3] | 代码生成 | 使用计划模式生成功能 |
-| [4. 使用 Playwright MCP 测试][ex4] | 外部工具 | 添加 Playwright MCP 服务器，并在浏览器中测试功能 |
+| [2. 添加星级评分][ex2] | 功能 | 实现星级评分并验证卡片显示 |
+| [3. 智能体模式][ex3] | 代码生成 | 使用计划模式和 Autopilot 实现筛选 |
+| [4. 自定义指令][ex4] | 上下文 | 添加项目指令并验证 Copilot 如何遵循它 |
 | [5. 智能体技能][ex5] | 技能 | 用专门的技能增强 Copilot |
-| [6. 自定义智能体][ex6] | 智能体 | 查看并使用自定义智能体 |
-| [7. 斜杠命令][ex7] | CLI 功能 | 探索上下文、模型、共享，以及可选的委托给 cloud agent |
-| [9. 回顾][ex9] | 总结 | 回顾关键概念和后续步骤 |
+| [6. Playwright MCP][ex6] | 外部工具 | 添加 Playwright MCP 服务器，并在浏览器中测试功能 |
+| [7. 质量保证智能体][ex7] | 智能体 | 评估需求、覆盖率和浏览器证据 |
+| [8. 创建拉取请求][ex8] | 拉取请求 | 审查筛选变更并创建可合并的 PR |
+| [9. CLI 高级工具][ex9] | CLI 功能 | 探索上下文、模型、共享、工作树和委托 |
+| [10. 回顾][ex10] | 总结 | 回顾关键概念和后续步骤 |
 | [可选：集成 Foundry][foundry] | 托管智能体 | 准备模型、构建并部署基于目录的 Backer Concierge，并将其连接到网站 |
 
 ## 先决条件
@@ -47,11 +49,13 @@ lastUpdated: 2026-06-30
 
 [ex0]: 0-prerequisites/
 [ex1]: 1-install-copilot-cli/
-[ex2]: 2-custom-instructions/
-[ex3]: 3-generating-code/
-[ex4]: 4-mcp/
+[ex2]: 2-add-star-rating/
+[ex3]: 3-agent-modes/
+[ex4]: 4-custom-instructions/
 [ex5]: 5-agent-skills/
-[ex6]: 6-custom-agents/
-[ex7]: 7-slash-commands/
+[ex6]: 6-mcp-playwright/
+[ex7]: 7-qa-agent/
+[ex8]: 8-create-pull-request/
+[ex9]: 9-cli-power-tools/
+[ex10]: 10-review/
 [foundry]: 8-foundry-agent/
-[ex9]: 9-review/

@@ -53,4 +53,5 @@ lastUpdated: 2026-10-12
 [lesson-10]: 10-remote/
 [lesson-11]: 11-canvas/
 [lesson-12]: 12-deploy-pages/
+[lesson-12]: 12-deploy-pages/
 [lesson-13]: 13-review/
